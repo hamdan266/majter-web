@@ -255,7 +255,7 @@ export default function PortfolioPage() {
             MAJTER<span className="text-[#E45B32]">.</span>
           </Link>
           <Link href="/" className="text-[10px] font-bold uppercase tracking-[0.14em] text-black/55 transition-colors hover:text-[#E45B32]">
-            Kembali ke beranda
+            Kembali ke beranda.
           </Link>
         </nav>
       </header>
