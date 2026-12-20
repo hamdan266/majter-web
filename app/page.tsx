@@ -134,7 +134,7 @@ export default function Home() {
                 href="#tentang"
                 className="border-b border-black/30 pb-2 text-[10px] font-bold uppercase tracking-[0.12em] transition-colors duration-300 hover:border-[#E45B32] hover:text-[#E45B32]"
               >
-                Tentang MAJTER
+                Tentang MAJTER.
               </a>
 
             </div>
