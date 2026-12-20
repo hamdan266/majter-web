@@ -112,7 +112,7 @@ export default function Home() {
           <FadeIn direction="up" delay={0.5}>
             <p className="mt-9 max-w-md text-sm leading-7 text-black/55 sm:text-base">
               Solusi ventilasi udara berbasis turbin untuk mendukung
-              sirkulasi udara yang lebih optimal pada bangunan
+              sirkulasi udara yang lebih optimal pada bangunan rumah huni,
               komersial maupun lingkungan industri.
             </p>
           </FadeIn>
