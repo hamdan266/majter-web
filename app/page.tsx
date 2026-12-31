@@ -24,7 +24,7 @@ export default function Home() {
 
       {/* NAVBAR */}
       <header className="relative z-50 border-b border-black/10 bg-[#F7F7F4]">
-        <nav className="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-5 lg:px-12">
+        <nav className="mx-auto flex max-w-360 items-center justify-between px-6 py-5 lg:px-12">
 
           {/* Logo */}
           <a
@@ -176,11 +176,11 @@ export default function Home() {
         </div>
 
         {/* Hero Visual */}
-        <div className="relative flex min-h-[480px] items-center justify-center overflow-hidden bg-[#EAEAE5] lg:col-span-6 lg:min-h-full">
+        <div className="relative flex min-h-120 items-center justify-center overflow-hidden bg-[#EAEAE5] lg:col-span-6 lg:min-h-full">
 
           {/* Background Details */}
           <div className="absolute inset-0 opacity-40">
-            <div className="absolute inset-0 bg-[linear-gradient(to_right,#1719180C_1px,transparent_1px),linear-gradient(to_bottom,#1719180C_1px,transparent_1px)] bg-[size:40px_40px]" />
+            <div className="absolute inset-0 bg-[linear-gradient(to_right,#1719180C_1px,transparent_1px),linear-gradient(to_bottom,#1719180C_1px,transparent_1px)] bg-size-[40px_40px]" />
           </div>
 
           <div className="absolute left-8 top-8 font-mono text-[9px] uppercase tracking-[0.2em] text-black/40">
